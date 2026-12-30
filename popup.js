@@ -13,7 +13,7 @@ const DEFAULT_SETTINGS = {
   filterExploreReels: true
 };
 
-// Load saved settings
+// Load saved settingss
 async function loadSettings() {
   const saved = await chrome.storage.local.get(DEFAULT_SETTINGS);
 
