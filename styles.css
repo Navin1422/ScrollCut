@@ -1,0 +1,51 @@
+
+#focusfeed-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.focusfeed-card {
+  text-align: center;
+  padding: 40px;
+  max-width: 420px;
+}
+
+.focusfeed-logo {
+  color: #c084fc;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.focusfeed-card h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.focusfeed-card p {
+  color: #b5b5c0;
+  line-height: 1.6;
+}
+
+.focusfeed-card span {
+  display: block;
+  margin-top: 25px;
+  color: #a78bfa;
+}
+
+/* Hide individual Reel links */
+a.focusfeed-hidden {
+  display: none !important;
+}
+
+/* Keep the overlay above Instagram */
+html.focusfeed-blocked {
+  overflow: hidden !important;
+}

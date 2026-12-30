@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ScrollCut",
+  "version": "0.1.0",
+  "description": "Hide Instagram Reels and keep your feed focused.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.instagram.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "FocusFeed"
+  }
+}

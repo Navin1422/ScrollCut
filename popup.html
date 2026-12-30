@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScrollCut</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">SC</div>
+      <div>
+        <h2>ScrollCut</h2>
+        <p class="subtitle">Scroll less. Live more.</p>
+      </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="settings">
+
+      <div class="setting">
+        <div class="setting-info">
+          <label for="instagramEnabled">
+            Block Instagram Reels
+          </label>
+          <p>Block the endless Reels feed.</p>
+        </div>
+        <input type="checkbox" id="instagramEnabled">
+      </div>
+
+      <div class="setting">
+        <div class="setting-info">
+          <label for="allowSharedReels">
+            Allow Shared Reels
+          </label>
+          <p>Watch Reels sent by friends in DMs.</p>
+        </div>
+        <input type="checkbox" id="allowSharedReels">
+      </div>
+
+      <div class="setting">
+        <div class="setting-info">
+          <label for="filterExploreReels">
+            Filter Explore Reels
+          </label>
+          <p>Hide Reels recommendations in Explore.</p>
+        </div>
+        <input type="checkbox" id="filterExploreReels">
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+    <footer>
+      <span class="status-dot"></span>
+      <span id="status">Loading settings...</span>
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 20px;
+  background: #101014;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  font-weight: bold;
+  font-size: 16px;
+}
+
+h2 {
+  margin: 0;
+  color: #c084fc;
+  font-size: 21px;
+}
+
+.subtitle {
+  margin: 4px 0 0;
+  color: #9999a5;
+  font-size: 12px;
+}
+
+.divider {
+  height: 1px;
+  background: #292932;
+  margin: 20px 0;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.setting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.setting-info {
+  flex: 1;
+}
+
+.setting-info label {
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.setting-info p {
+  margin: 5px 0 0;
+  color: #92929e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+input[type="checkbox"] {
+  width: 38px;
+  height: 20px;
+  accent-color: #a855f7;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #aaaab5;
+  font-size: 11px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
