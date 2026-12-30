@@ -1,0 +1,89 @@
+#focusfeed-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #101014;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.focusfeed-card {
+  text-align: center;
+  padding: 40px;
+  max-width: 420px;
+}
+
+.focusfeed-logo {
+  color: #c084fc;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.focusfeed-card h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.focusfeed-card p {
+  color: #b5b5c0;
+  line-height: 1.6;
+}
+
+.focusfeed-card span {
+  display: block;
+  margin-top: 25px;
+  color: #a78bfa;
+}
+
+/* Keep the overlay above YouTube */
+html.focusfeed-blocked {
+  overflow: hidden !important;
+}
+
+/* Hide Shorts UI elements while YouTube Shorts blocking is enabled */
+html.focusfeed-yt-enabled .focusfeed-shorts-hidden,
+/* Desktop sidebar & mini sidebar Shorts links */
+html.focusfeed-yt-enabled ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.focusfeed-yt-enabled ytd-guide-entry-renderer:has(a[href="/shorts"]),
+html.focusfeed-yt-enabled ytd-guide-entry-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+html.focusfeed-yt-enabled ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+html.focusfeed-yt-enabled ytd-mini-guide-entry-renderer:has(a[href="/shorts"]),
+html.focusfeed-yt-enabled ytd-mini-guide-entry-renderer:has(a[href^="/shorts/"]),
+/* Shorts shelves & sections on Home, Subscriptions, Search, and Channels */
+html.focusfeed-yt-enabled ytd-rich-shelf-renderer[is-shorts],
+html.focusfeed-yt-enabled ytd-reel-shelf-renderer,
+html.focusfeed-yt-enabled ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]),
+html.focusfeed-yt-enabled ytd-rich-section-renderer:has(ytd-reel-shelf-renderer),
+html.focusfeed-yt-enabled grid-shelf-view-model:has(a[href*="/shorts/"]),
+/* Individual Shorts items in feeds, search, history, and recommendations */
+html.focusfeed-yt-enabled ytd-reel-item-renderer,
+html.focusfeed-yt-enabled ytm-shorts-lockup-view-model,
+html.focusfeed-yt-enabled ytm-shorts-lockup-view-model-v2,
+html.focusfeed-yt-enabled ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytd-rich-item-renderer:has(a[href*="/shorts/"]),
+html.focusfeed-yt-enabled ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model),
+html.focusfeed-yt-enabled ytd-rich-item-renderer:has(ytm-shorts-lockup-view-model-v2),
+html.focusfeed-yt-enabled ytd-video-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytd-video-renderer:has(a[href*="/shorts/"]),
+html.focusfeed-yt-enabled ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+html.focusfeed-yt-enabled ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+html.focusfeed-yt-enabled yt-lockup-view-model:has(a[href*="/shorts/"]),
+/* Channel Shorts tab & search filter chip */
+html.focusfeed-yt-enabled yt-tab-shape[tab-title="Shorts"],
+html.focusfeed-yt-enabled yt-chip-cloud-chip-renderer:has(yt-formatted-string[title="Shorts"]),
+/* Mobile YouTube Shorts UI */
+html.focusfeed-yt-enabled ytm-reel-shelf-renderer,
+html.focusfeed-yt-enabled ytm-rich-section-renderer:has(ytm-reel-shelf-renderer),
+html.focusfeed-yt-enabled ytm-pivot-bar-item-renderer:has(.pivot-shorts),
+html.focusfeed-yt-enabled ytm-pivot-bar-item-renderer:has([aria-label="Shorts"]),
+html.focusfeed-yt-enabled ytm-video-with-context-renderer:has(a[href^="/shorts/"]),
+html.focusfeed-yt-enabled ytm-compact-video-renderer:has(a[href^="/shorts/"]) {
+  display: none !important;
+}

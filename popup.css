@@ -103,3 +103,7 @@ footer {
   border-radius: 50%;
   background: #22c55e;
 }
+
+.status-dot.paused {
+  background: #71717a;
+}
